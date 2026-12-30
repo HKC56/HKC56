@@ -17,6 +17,17 @@ I'm HKC, a Computer Applications undergraduate interested in building interactiv
 | [**ABYSS**](https://github.com/HKC56/abyss-) | An interactive 3D ocean exploration experience. | In development |
 | [**Seed Vault**](https://github.com/HKC56/Seedvault) | A digital botanical museum exploring seeds and biodiversity. | In development |
 
+### 🧩 Practical tools
+
+| Project | What it does |
+| :--- | :--- |
+| [**ContextKit**](https://github.com/HKC56/contextkit-workspace) | Organizes context for AI assistants and builds deterministic context packs. |
+| [**DecisionDesk**](https://github.com/HKC56/decisiondesk) | Tracks team decisions, evidence, experiments and review dates. |
+| [**Runway Lab**](https://github.com/HKC56/runway-lab) | Compares transparent, editable cash runway scenarios. |
+| [**Proofline**](https://github.com/HKC56/proofline) | Helps people review AI-generated claims against human-supplied evidence. |
+
+All four are local-first software projects with source code, documentation and automated tests.
+
 ### 📚 Currently exploring
 
 - Interactive 3D experiences and web development
