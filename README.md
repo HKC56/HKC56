@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="HKC — a cozy coastal study with books, plants and a laptop" />
+  <img src="assets/moonlit-study.jpg" width="100%" alt="Illustrated moonlit coastal study with books, a reading lamp and a laptop" />
   <br/><br/>
   <em>A curious learner exploring technology, nature and the world around us.</em>
 </div>
