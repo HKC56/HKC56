@@ -31,6 +31,8 @@ A curious learner exploring technology, nature and the world around us. I enjoy 
   <a href="https://github.com/HKC56/decisiondesk"><img src="assets/pixel-decisiondesk.svg" width="48%" alt="DecisionDesk — Decisions, evidence and experiments. Open repository." /></a>
   <a href="https://github.com/HKC56/runway-lab"><img src="assets/pixel-runway-lab.svg" width="48%" alt="Runway Lab — Cash runway scenario planner. Open repository." /></a>
   <a href="https://github.com/HKC56/proofline"><img src="assets/pixel-proofline.svg" width="48%" alt="Proofline — Review AI claims against evidence. Open repository." /></a>
+  <a href="https://github.com/HKC56/moonroom-focus"><img src="assets/pixel-moonroom.svg" width="48%" alt="Moonroom — Animated pixel-art focus timer. Open repository." /></a>
+  <a href="https://github.com/HKC56/ailogy-atlas"><img src="assets/pixel-ailogy.svg" width="48%" alt="Ailogy Atlas — Curated AI learning archive. Open repository." /></a>
 </div>
 
 <details>
@@ -44,6 +46,13 @@ Two ongoing concepts exploring the ocean and biodiversity through interactive 3D
 <summary><strong>ContextKit, DecisionDesk, Runway Lab + Proofline — practical tools</strong></summary>
 
 Four local-first projects with source code, documentation and automated tests. These are independent learning projects and practical prototypes, not deployed enterprise products.
+
+</details>
+
+<details>
+<summary><strong>Moonroom + Ailogy Atlas — focus and learning</strong></summary>
+
+A pixel-art focus workspace and a curated AI learning archive with 141 resources, nineteen videos, nine learning paths, and an interactive history timeline.
 
 </details>
 
